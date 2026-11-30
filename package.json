@@ -1,0 +1,11 @@
+{
+  "name": "salo",
+  "private": true,
+  "packageManager": "pnpm@12.23.0",
+  "scripts": {
+    "mobile": "pnpm --filter @salo/mobile start",
+    "web": "pnpm --filter @salo/web dev",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test"
+  }
+}

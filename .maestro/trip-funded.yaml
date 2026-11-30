@@ -1,0 +1,12 @@
+appId: app.salo.mobile
+---
+- clearState
+- launchApp
+- tapOn: Open La Union weekend
+- assertVisible: "Confirmed: ₱10,000"
+- tapOn: Pay my share
+- tapOn: I sent it
+- assertVisible: Awaiting confirmation
+- tapOn: Confirm demo receipt
+- assertVisible: Ready to book.
+- assertVisible: "₱12,000 received"
